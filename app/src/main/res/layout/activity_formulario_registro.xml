@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/formularioRegistro"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorBackground"
+    android:backgroundTint="@color/colorBackground"
+    tools:context=".ui.auth.FormularioRegistroActivity">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="412dp"
+        android:layout_height="80dp"
+        android:background="@drawable/toolbar_bg"
+        android:backgroundTint="@color/colorPrimaryTomato"
+        android:elevation="10dp"
+        android:paddingTop="14dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:navigationIcon="@drawable/outline_arrow_left_alt_24"
+        app:menu="@menu/toolbar_menu"/>
+
+
+     <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/materialTextView"
+        android:layout_width="280dp"
+        android:layout_height="80dp"
+        android:layout_marginBottom="10dp"
+        android:elevation="12dp"
+        android:paddingTop="20dp"
+        android:text="Registro de Cliente"
+        android:textAlignment="center"
+        android:textColor="@color/colorOnSecondary"
+        android:textSize="28sp"
+        app:fontFamily="sans-serif-regular"
+        app:layout_constraintBottom_toBottomOf="@+id/toolbar"
+        app:layout_constraintEnd_toEndOf="@+id/toolbar"
+        app:layout_constraintHorizontal_bias="0.492"
+        app:layout_constraintStart_toStartOf="@+id/toolbar"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0" />
+
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/txtIn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="90dp"
+        android:elevation="12dp"
+        android:text="Ingresá los datos personales"
+        android:textColor="@color/colorText"
+        android:textSize="22sp"
+        app:fontFamily="sans-serif-medium"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.311"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/toolbar" />
+
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/tv1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="40dp"
+        android:elevation="12dp"
+        android:text="DNI: "
+        android:textColor="@color/colorText"
+        android:textSize="20sp"
+        app:fontFamily="sans-serif-light"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txtIn" />
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/tvDNI"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:elevation="12dp"
+        android:text="12345678"
+        android:textColor="@color/colorText"
+        android:textSize="20sp"
+        app:fontFamily="sans-serif-light"
+        app:layout_constraintStart_toEndOf="@+id/tv1"
+        app:layout_constraintTop_toBottomOf="@+id/txtIn" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/textInputNombre"
+        android:layout_width="330dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Nombre *"
+        app:boxStrokeWidth="0dp"
+        app:boxStrokeWidthFocused="0dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.40"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvDNI">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/inputNombre"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/rounded_edittext_background"
+            android:focusable="true"
+            android:textColor="@color/colorText"
+            />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/textInputApellido"
+        android:layout_width="330dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Apellido *"
+        app:boxStrokeColor="#00FAF6F6"
+        app:boxStrokeWidth="0dp"
+        app:boxStrokeWidthFocused="0dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.40"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textInputNombre">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/inputApellido"
+            android:layout_width="match_parent"
+            android:layout_height="59dp"
+            android:background="@drawable/rounded_edittext_background"
+            android:focusable="true"
+            android:textColor="@color/colorText" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/textInputDomicilio"
+        android:layout_width="330dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Domicilio *"
+        app:boxStrokeWidth="0dp"
+        app:boxStrokeWidthFocused="0dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.40"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textInputApellido">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/inputDomicilio"
+            android:layout_width="match_parent"
+            android:layout_height="59dp"
+            android:background="@drawable/rounded_edittext_background"
+            android:focusable="true"
+            android:textColor="@color/colorText" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/textInputMail"
+        android:layout_width="330dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Email *"
+        app:boxStrokeWidth="0dp"
+        app:boxStrokeWidthFocused="0dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.40"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textInputDomicilio">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/inputMail"
+            android:layout_width="match_parent"
+            android:layout_height="59dp"
+            android:background="@drawable/rounded_edittext_background"
+            android:focusable="true"
+            android:textColor="@color/colorText"
+            android:inputType="textEmailAddress"
+           />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/textInputTelefono"
+        android:layout_width="330dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Telefono *"
+        app:boxStrokeWidth="0dp"
+        app:boxStrokeWidthFocused="0dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.40"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textInputMail">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/inputTelefono"
+            android:layout_width="match_parent"
+            android:layout_height="59dp"
+            android:background="@drawable/rounded_edittext_background"
+            android:focusable="true"
+            android:inputType="phone"
+            android:textColor="@color/colorText"
+            android:maxLength="10"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/textInputFechaNac"
+        android:layout_width="330dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Fecha Nac. *"
+        app:boxStrokeWidth="0dp"
+        app:boxStrokeWidthFocused="0dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.40"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textInputTelefono">
+
+        <!-- <DatePicker
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:id="@+id/datePicker"
+            android:layout_gravity="center"
+            /> -->
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/inputFechaNac"
+            android:layout_width="match_parent"
+            android:layout_height="59dp"
+            android:background="@drawable/rounded_edittext_background"
+            android:clickable="true"
+            android:focusable="false"
+            android:inputType="datetime|date"
+            android:textColor="@color/colorText" />
+
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/menuGenero"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+        android:layout_width="330dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:background="@color/colorOnError"
+        android:hint="Genero *"
+        app:boxBackgroundMode="outline"
+        app:boxCornerRadiusBottomEnd="12dp"
+        app:boxCornerRadiusBottomStart="12dp"
+        app:boxCornerRadiusTopEnd="12dp"
+        app:boxCornerRadiusTopStart="12dp"
+        app:boxStrokeColor="@color/toggle_text_color"
+        app:boxStrokeWidth="1dp"
+        app:endIconMode="dropdown_menu"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.40"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textInputFechaNac">
+
+        <AutoCompleteTextView
+            android:id="@+id/autoCompleteGenero"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/colorText" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.switchmaterial.SwitchMaterial
+        android:id="@+id/switchApto"
+        android:layout_width="188dp"
+        android:layout_height="32dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="52dp"
+        android:backgroundTint="@color/colorPrimaryTomato"
+        android:backgroundTintMode="add"
+        android:fontFamily="sans-serif-medium"
+        android:text="Presenta apto físico *"
+        android:textAlignment="viewStart"
+        android:textColor="@color/colorTextSecondary"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/menuGenero" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSocio"
+        android:layout_width="157dp"
+        android:layout_height="53dp"
+        android:layout_marginTop="90dp"
+        android:layout_marginEnd="30dp"
+        android:fontFamily="sans-serif-medium"
+        android:text="Socio"
+        android:textColor="@color/colorChipBackground"
+        app:cornerRadius="15dp"
+        app:icon="@drawable/baseline_groups_24"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/menuGenero" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnNoSocio"
+        android:layout_width="157dp"
+        android:layout_height="53dp"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="90dp"
+        android:layout_marginEnd="20dp"
+        android:fontFamily="sans-serif-medium"
+        android:text="No socio"
+        android:textColor="@color/colorChipBackground"
+        app:cornerRadius="15dp"
+        app:icon="@drawable/baseline_person_24"
+        app:layout_constraintEnd_toStartOf="@+id/btnSocio"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/menuGenero" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
