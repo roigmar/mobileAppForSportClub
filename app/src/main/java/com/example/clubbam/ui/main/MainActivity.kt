@@ -1,9 +1,9 @@
 package com.example.clubbam.ui.main
 
-import android.annotation.SuppressLint
 import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
+import android.widget.EditText
 import android.widget.TextView
 import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
@@ -17,7 +17,6 @@ import com.example.clubbam.data.SessionManager
 import com.example.clubbam.ui.auth.RecuperarActivity
 
 class MainActivity : AppCompatActivity() {
-    @SuppressLint("WrongViewCast")
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
@@ -28,8 +27,8 @@ class MainActivity : AppCompatActivity() {
             insets
         }
 
-        val txtUsuario = findViewById<TextView>(R.id.txtUsuario)
-        val editTextTextPassword = findViewById<TextView>(R.id.editTextTextPassword)
+        val txtUsuario = findViewById<EditText>(R.id.txtUsuario)
+        val editTextTextPassword = findViewById<EditText>(R.id.editTextTextPassword)
 
         val dbHelper = DBHelper(this)
 
